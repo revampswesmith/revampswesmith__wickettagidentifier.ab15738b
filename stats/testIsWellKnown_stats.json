@@ -1,0 +1,1159 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2339 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetWicketTagIdentifierOrig:(I)V.0 iteration 1 file Main.java line 71 function java::Main.nondetWicketTagIdentifierOrig:(I)V bytecode-index 16 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.0 iteration 1 file Main.java line 88 function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set; bytecode-index 18 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.check:()Z.0 iteration 1 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Unwinding loop java::Main.check:()Z.0 iteration 2 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Not unwinding loop java::Main.check:()Z.0 iteration 3 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Unwinding loop java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.0 iteration 1 file org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java line 158 function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z bytecode-index 21 thread 0
+Unwinding loop java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.0 iteration 2 file org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java line 158 function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z bytecode-index 21 thread 0
+Not unwinding loop java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.0 iteration 3 file org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java line 158 function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z bytecode-index 21 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.0 iteration 1 file Main.java line 88 function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set; bytecode-index 18 thread 0
+Unwinding loop java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.0 iteration 2 file Main.java line 88 function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set; bytecode-index 18 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.check:()Z.0 iteration 1 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Unwinding loop java::Main.check:()Z.0 iteration 2 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Not unwinding loop java::Main.check:()Z.0 iteration 3 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.check:()Z.0 iteration 1 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Unwinding loop java::Main.check:()Z.0 iteration 2 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+Not unwinding loop java::Main.check:()Z.0 iteration 3 file Main.java line 124 function java::Main.check:()Z bytecode-index 39 thread 0
+aborting path on assume(false) at file Main.java line 59 function java::Main.testIsWellKnown:()V bytecode-index 33 thread 0
+Runtime Symex: 1.51043s
+size of program expression: 11260 steps
+simple slicing removed 6 assignments
+Generated 1094 VCC(s), 433 remaining after simplification
+Runtime Postprocess Equation: 0.00221106s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 0.183562s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+Runtime Post-process: 3.912e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.376e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.831e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.86e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.704e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.644e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.446e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.546e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.328e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.886e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.471e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.503e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.328e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.399e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.518e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.581e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.452e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.846e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.511e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.349e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.444e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.919e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.427e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.454e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.756e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.009e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.65e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.82e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 2.167e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.139e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.938e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.053e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.806e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.146e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.816e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.147e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.84e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.896e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.66e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.834e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.522e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.669e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.451e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.746e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.4e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.611e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.685e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.557e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.803e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.504e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.487e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.315e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.853e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.419e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.445e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.516e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.679e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.838e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.269e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.884e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.861e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.591e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.987e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.75e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.708e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.802e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.905e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.691e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.87e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.734e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.016e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.642e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.865e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.668e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.856e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.939e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.066e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.73e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.696e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.572e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.897e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.629e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.477e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.353e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.584e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.441e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.109e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.755e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.677e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.639e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.659e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.601e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.556e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.731e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.686e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.621e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.476e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.265e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.658e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.446e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.765e-06s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.39e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.668e-06s
+258 variables, 415 clauses
+SAT checker: instance is UNSATISFIABLE
+Runtime Post-process: 1.394e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.6804e-05s
+129 variables, 222 clauses
+SAT checker: instance is UNSATISFIABLE
+284002 variables, 577723 clauses
+SAT checker: instance is SATISFIABLE
+BV-Refinement: got SAT, and it simulates => SAT
+Total iterations: 1
+Runtime Post-process: 3.943e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.349e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.796e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.476e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.112e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.536e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.668e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.126e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.677e-06s
+98 variables, 39 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.59e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.18e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.768e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.663e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.157e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.18e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.659e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.15e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.112e-06s
+164 variables, 50 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.59e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.086e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.153e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.337e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.89e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.626e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.444e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.163e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.479e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.611e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.055e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.761e-06s
+130 variables, 44 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.582e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.144e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.774e-06s
+132 variables, 44 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.505e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.129e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.602e-06s
+171 variables, 50 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.593e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.334e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.694e-06s
+99 variables, 39 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.395e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.042e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.676e-06s
+165 variables, 50 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.491e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.106e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.562e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.512e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.158e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.584e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.522e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.118e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.817e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.363e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.038e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.521e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.497e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.329e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.777e-06s
+98 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.36e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.094e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.512e-06s
+99 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.377e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.98e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.363e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.676e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.078e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.035e-06s
+196 variables, 152 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.317e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.331e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.215e-06s
+98 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.695e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.138e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.435e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.609e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.17e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.785e-06s
+99 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.888e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.198e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.04e-06s
+295 variables, 240 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.603e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.146e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.799e-06s
+267 variables, 239 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.603e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.081e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.874e-06s
+98 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.636e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.139e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.788e-06s
+99 variables, 35 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.472e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.023e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.342e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.755e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.012e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.978e-06s
+130 variables, 93 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.421e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.104e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.781e-06s
+273 variables, 239 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.656e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.174e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.947e-06s
+273 variables, 239 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.628e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.142e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+197 variables, 152 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.475e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.78e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.735e-06s
+296 variables, 240 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.758e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.11e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.7e-06s
+197 variables, 152 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.597e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.09e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.665e-06s
+296 variables, 240 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.523e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.182e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.419e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.399e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.016e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.205e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.275e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.025e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.177e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.81e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.06e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.07e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.02e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.07e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.208e-06s
+163 variables, 92 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.29e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.06e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.144e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.041e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.08e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.86e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.46e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.64e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.016e-06s
+163 variables, 92 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.21e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.48e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.82e-07s
+134 variables, 91 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.01e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.9e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.048e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.32e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.24e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.12e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.72e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.06e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.391e-06s
+130 variables, 90 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.491e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.112e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.642e-06s
+137 variables, 91 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.281e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.352e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.39e-06s
+137 variables, 91 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.383e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.95e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.68e-06s
+164 variables, 92 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.332e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.013e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.452e-06s
+164 variables, 92 clauses
+SAT checker: instance is SATISFIABLE
+659500 variables, 1368867 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 4.60333s
+Runtime decision procedure: 4.78956s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.equalsIgnoreCase:(Ljava/lang/String;)Z
+[java::java.lang.String.equalsIgnoreCase:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.equalsIgnoreCase:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.equalsIgnoreCase:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.equalsIgnoreCase:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+function java::java.lang.String.toLowerCase:()Ljava/lang/String;
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.1] assertion: SUCCESS
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.2] assertion: SUCCESS
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.3] assertion: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 9 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:()Z
+[java::Main.check:()Z.null-pointer-exception.1] line 119 Null pointer check: SUCCESS
+[java::Main.check:()Z.bad-dynamic-cast.1] line 120 Dynamic cast check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.2] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.3] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.4] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.5] line 121 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.6] line 121 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.7] line 123 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.8] line 123 Null pointer check: SUCCESS
+[java::Main.check:()Z.unwind.0] line 124 unwinding assertion loop 0: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.9] line 125 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetComponentTag:(I)Lorg/apache/wicket/markup/ComponentTag;
+[java::Main.nondetComponentTag:(I)Lorg/apache/wicket/markup/ComponentTag;.null-pointer-exception.1] line 45 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;
+[java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.null-pointer-exception.1] line 81 Null pointer check: SUCCESS
+[java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.null-pointer-exception.2] line 86 Null pointer check: SUCCESS
+
+Main.java function java::Main.testIsWellKnown:()V
+[java::Main.testIsWellKnown:()V.1] line 49 no uncaught exception: SUCCESS
+[java::Main.testIsWellKnown:()V.assertion.1] line 59 assertion at file Main.java line 59 function java::Main.testIsWellKnown:()V bytecode-index 33: SUCCESS
+[java::Main.testIsWellKnown:()V.null-pointer-exception.1] line 59 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.<init>:()V
+[java::java.lang.Class.<init>:()V.null-pointer-exception.1] line 44 Null pointer check: SUCCESS
+[java::java.lang.Class.<init>:()V.null-pointer-exception.2] line 387 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.1] line 114 Null pointer check: SUCCESS
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.2] line 115 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.<init>:(I)V
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.1] line 625 Null pointer check: SUCCESS
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.2] line 626 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.equals:(Ljava/lang/Object;)Z
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 750 Dynamic cast check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 750 Null pointer check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 750 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.intValue:()I
+[java::java.lang.Integer.intValue:()I.null-pointer-exception.1] line 669 Null pointer check: SUCCESS
+
+java/lang/Number.java function java::java.lang.Number.<init>:()V
+[java::java.lang.Number.<init>:()V.null-pointer-exception.1] line 55 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+[java::java.lang.String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;.null-pointer-exception.1] line 3564 Null pointer check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/ComponentTag.java function java::org.apache.wicket.markup.ComponentTag.<init>:(Ljava/lang/String;)V
+[java::org.apache.wicket.markup.ComponentTag.<init>:(Ljava/lang/String;)V.null-pointer-exception.1] line 73 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.ComponentTag.<init>:(Ljava/lang/String;)V.null-pointer-exception.2] line 74 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/ComponentTag.java function java::org.apache.wicket.markup.ComponentTag.getName:()Ljava/lang/String;
+[java::org.apache.wicket.markup.ComponentTag.getName:()Ljava/lang/String;.null-pointer-exception.1] line 78 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.1] line 117 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.2] line 117 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.3] line 119 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.1] line 123 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.2] line 125 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.3] line 126 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.4] line 126 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.5] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.6] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.7] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.8] line 130 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.9] line 130 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.next:()Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 138 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.1] line 8 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.2] line 9 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.3] line 10 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.access$000:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.access$000:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.access$100:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.access$100:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V
+[java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V.null-pointer-exception.1] line 22 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V.null-pointer-exception.2] line 23 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V.null-pointer-exception.3] line 26 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V.null-pointer-exception.4] line 26 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.add:(Ljava/lang/Object;)V.null-pointer-exception.5] line 27 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 46 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 47 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 47 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 50 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 51 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 51 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 35 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 40 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.2] line 62 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.3] line 64 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.iterator:()Ljava/util/Iterator;
+[java::org.apache.wicket.markup.parser.filter.List.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 117 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.size:()I
+[java::org.apache.wicket.markup.parser.filter.List.size:()I.null-pointer-exception.1] line 14 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.size:()I.null-pointer-exception.2] line 16 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.3] line 19 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.4] line 20 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.5] line 21 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 95 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 98 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 98 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 35 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.9] line 42 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.10] line 42 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.11] line 43 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.12] line 43 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.13] line 44 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.14] line 44 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.15] line 45 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.16] line 45 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 27 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 63 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 64 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 65 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 68 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 68 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 69 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 70 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 71 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 74 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 75 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 76 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 79 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 79 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 80 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 81 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 82 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.<clinit>:()V
+[java::org.apache.wicket.markup.parser.filter.Set.<clinit>:()V.null-pointer-exception.1] line 11 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.3] line 18 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V
+[java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V.null-pointer-exception.1] line 62 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V.null-pointer-exception.2] line 62 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 46 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 46 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 84 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 85 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 85 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 85 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierNew.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.1] line 153 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.2] line 153 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.3] line 154 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.init:()V
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.init:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.bad-dynamic-cast.1] line 152 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.1] line 152 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.2] line 152 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.3] line 152 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.4] line 154 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.null-pointer-exception.5] line 154 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.isWellKnown:(Lorg/apache/wicket/markup/ComponentTag;)Z.unwind.0] line 158 unwinding assertion loop 0: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.registerWellKnownTagName:(Ljava/lang/String;)V
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.registerWellKnownTagName:(Ljava/lang/String;)V.null-pointer-exception.1] line 134 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.registerWellKnownTagName:(Ljava/lang/String;)V.null-pointer-exception.2] line 137 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.registerWellKnownTagName:(Ljava/lang/String;)V.null-pointer-exception.3] line 139 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 195 failed (1 iterations)
+VERIFICATION SUCCESSFUL

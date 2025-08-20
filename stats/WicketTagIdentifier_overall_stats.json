@@ -1,0 +1,12 @@
+{
+    "benchmark": "WicketTagIdentifier",
+    "passed_tests": [
+        "testInit",
+        "testRegisterWellKnownTagName",
+        "testIsWellKnown"
+    ],
+    "total_tests": 3,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/WicketTagIdentifier/build/libs/WicketTagIdentifier-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/WicketTagIdentifier/stats",
+    "failed": []
+}

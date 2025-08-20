@@ -1,0 +1,299 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2339 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.0 iteration 1 file Main.java line 88 function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set; bytecode-index 18 thread 0
+Unwinding loop java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.0 iteration 2 file Main.java line 88 function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set; bytecode-index 18 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::org.apache.wicket.markup.parser.filter.Set.<clinit_wrapper> iteration 1
+Runtime Symex: 0.216318s
+size of program expression: 2269 steps
+simple slicing removed 771 assignments
+Generated 175 VCC(s), 13 remaining after simplification
+Runtime Postprocess Equation: 0.00040587s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 0.00798703s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+Runtime Post-process: 3.569e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.27e-06s
+136 variables, 457 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+16027 variables, 18988 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 0.0236043s
+Runtime decision procedure: 0.0318361s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+function java::java.lang.String.toLowerCase:()Ljava/lang/String;
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.1] assertion: SUCCESS
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.2] assertion: SUCCESS
+[java::java.lang.String.toLowerCase:()Ljava/lang/String;.3] assertion: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 9 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:()Z
+[java::Main.check:()Z.null-pointer-exception.1] line 119 Null pointer check: SUCCESS
+[java::Main.check:()Z.bad-dynamic-cast.1] line 120 Dynamic cast check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.2] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.3] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.4] line 120 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.5] line 121 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.6] line 121 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.7] line 123 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.8] line 123 Null pointer check: SUCCESS
+[java::Main.check:()Z.null-pointer-exception.9] line 125 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;
+[java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.null-pointer-exception.1] line 81 Null pointer check: SUCCESS
+[java::Main.nondetSet_String:(I)Lorg/apache/wicket/markup/parser/filter/Set;.null-pointer-exception.2] line 86 Null pointer check: SUCCESS
+
+Main.java function java::Main.testInit:()V
+[java::Main.testInit:()V.1] line 16 no uncaught exception: SUCCESS
+[java::Main.testInit:()V.assertion.1] line 22 assertion at file Main.java line 22 function java::Main.testInit:()V bytecode-index 17: SUCCESS
+[java::Main.testInit:()V.null-pointer-exception.1] line 22 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.<init>:()V
+[java::java.lang.Class.<init>:()V.null-pointer-exception.1] line 44 Null pointer check: SUCCESS
+[java::java.lang.Class.<init>:()V.null-pointer-exception.2] line 387 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.1] line 114 Null pointer check: SUCCESS
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.2] line 115 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.<init>:(I)V
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.1] line 625 Null pointer check: SUCCESS
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.2] line 626 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.equals:(Ljava/lang/Object;)Z
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 750 Dynamic cast check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 750 Null pointer check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 750 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.intValue:()I
+[java::java.lang.Integer.intValue:()I.null-pointer-exception.1] line 669 Null pointer check: SUCCESS
+
+java/lang/Number.java function java::java.lang.Number.<init>:()V
+[java::java.lang.Number.<init>:()V.null-pointer-exception.1] line 55 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+[java::java.lang.String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;.null-pointer-exception.1] line 3564 Null pointer check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.1] line 117 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.2] line 117 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.<init>:(Lorg/apache/wicket/markup/parser/filter/List;)V.null-pointer-exception.3] line 119 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.1] line 123 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.2] line 125 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.3] line 126 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.4] line 126 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.5] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.6] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.7] line 129 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.8] line 130 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List$1.hasNext:()Z.null-pointer-exception.9] line 130 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List$1.next:()Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 138 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.1] line 8 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.2] line 9 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.<init>:()V.null-pointer-exception.3] line 10 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.access$000:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.access$000:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.access$100:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.access$100:(Lorg/apache/wicket/markup/parser/filter/List;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 35 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 40 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.2] line 62 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.get:(I)Ljava/lang/Object;.null-pointer-exception.3] line 64 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.iterator:()Ljava/util/Iterator;
+[java::org.apache.wicket.markup.parser.filter.List.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 117 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/List.java function java::org.apache.wicket.markup.parser.filter.List.size:()I
+[java::org.apache.wicket.markup.parser.filter.List.size:()I.null-pointer-exception.1] line 14 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.List.size:()I.null-pointer-exception.2] line 16 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.3] line 19 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.4] line 20 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.<init>:()V.null-pointer-exception.5] line 21 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 92 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 95 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 98 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 98 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 35 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 36 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 37 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 38 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 39 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.9] line 42 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.10] line 42 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.11] line 43 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.12] line 43 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.13] line 44 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.14] line 44 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.15] line 45 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.16] line 45 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Map.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 27 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Map.java function java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 63 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 64 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 65 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 68 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 68 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 69 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 70 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 71 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 74 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 75 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 76 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 79 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 79 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 80 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 81 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 82 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.<clinit>:()V
+[java::org.apache.wicket.markup.parser.filter.Set.<clinit>:()V.null-pointer-exception.1] line 11 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.<init>:()V
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.<init>:()V.null-pointer-exception.3] line 18 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V
+[java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V.null-pointer-exception.1] line 62 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.add:(Ljava/lang/Object;)V.null-pointer-exception.2] line 62 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 46 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 46 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/Set.java function java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 84 Dynamic cast check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 85 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 85 Null pointer check: SUCCESS
+[java::org.apache.wicket.markup.parser.filter.Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 85 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierNew.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.init:()V
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierNew.init:()V.null-pointer-exception.1] line 59 Null pointer check: SUCCESS
+
+org/apache/wicket/markup/parser/filter/WicketTagIdentifierOrig.java function java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.init:()V
+[java::org.apache.wicket.markup.parser.filter.WicketTagIdentifierOrig.init:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 163 failed (1 iterations)
+VERIFICATION SUCCESSFUL
